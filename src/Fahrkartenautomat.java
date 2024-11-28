@@ -52,16 +52,16 @@ class Fahrkartenautomat {
 			System.out.printf("Noch zu zahlen: %.2f Euro \n", nochZuZahlen);
 			System.out.print("Eingabe (mind. 5 Cent, höchstens 20 Euro): \n");
 			eingeworfeneMuenze = tastatur.nextDouble();
-			eingezahlterGesamtbetrag = eingezahlterGesamtbetrag + eingeworfeneMuenze;
-		}
 
-		if (eingeworfeneMuenze == 0.05 || eingeworfeneMuenze == 0.10 || eingeworfeneMuenze == 0.20 ||
-		eingeworfeneMuenze == 0.05 || eingeworfeneMuenze == 1 || eingeworfeneMuenze == 2 || eingeworfeneMuenze == 5 ||
-		eingeworfeneMuenze == 10 || eingeworfeneMuenze == 20) {
-			eingezahlterGesamtbetrag = eingezahlterGesamtbetrag + eingeworfeneMuenze;
 
-		} else {
-			System.out.println(">>Kein gültiges Zahlungmittel");
+			if (eingeworfeneMuenze == 0.05 || eingeworfeneMuenze == 0.10 || eingeworfeneMuenze == 0.20 ||
+					eingeworfeneMuenze == 0.5 || eingeworfeneMuenze == 1 || eingeworfeneMuenze == 2 || eingeworfeneMuenze == 5 ||
+					eingeworfeneMuenze == 10 || eingeworfeneMuenze == 20) {
+				eingezahlterGesamtbetrag = eingezahlterGesamtbetrag + eingeworfeneMuenze;
+
+			} else {
+				System.out.println(">>Kein gültiges Zahlungmittel");
+			}
 		}
 
 
