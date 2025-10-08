@@ -1,27 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="AnalysisUIOptions">
-    <option name="SCOPE_TYPE" value="8" />
-    <option name="CUSTOM_SCOPE_NAME" value="Raumschiff" />
-  </component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b84e64ce-c294-4858-b8b1-a2194531a68e" name="Changes" comment="java exercises">
+    <list default="true" id="b84e64ce-c294-4858-b8b1-a2194531a68e" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
-  </component>
-  <component name="FileTemplateManagerImpl">
-    <option name="RECENT_TEMPLATES">
-      <list>
-        <option value="Class" />
-      </list>
-    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -32,15 +21,12 @@
     "assignee": "Oleksandra-Sapielnikova"
   }
 }]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "git@github.com:Oleksandra-Sapielnikova/HelloWorld.git",
-    "accountId": "78c6105b-b1ca-45b0-afac-e928988ffa01"
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;git@github.com:Oleksandra-Sapielnikova/HelloWorld.git&quot;,
+    &quot;accountId&quot;: &quot;78c6105b-b1ca-45b0-afac-e928988ffa01&quot;
   }
-}]]></component>
-  <component name="NamedScopeManager">
-    <scope name="Raumschiff" pattern="src:Raumschiff.*" />
-  </component>
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
 }</component>
@@ -51,88 +37,19 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "Application.A421_Rabattsystem.executor": "Run",
-    "Application.A422_GroessterWert.executor": "Run",
-    "Application.A423_BMI.executor": "Run",
-    "Application.A51_Schleifen.executor": "Run",
-    "Application.A521_Addieren.executor": "Run",
-    "Application.A522_EinMalEins.executor": "Run",
-    "Application.A523_Zinseszins.executor": "Run",
-    "Application.A524_Matrix.executor": "Run",
-    "Application.A5_1_2_Algorithmen_planen.executor": "Run",
-    "Application.A621_Volumen.executor": "Run",
-    "Application.A623_PCHaendler.executor": "Run",
-    "Application.A624_Urlaub.executor": "Run",
-    "Application.A722_ArrayUebung.executor": "Run",
-    "Application.A731_Suche.executor": "Run",
-    "Application.A733_Wetterstation (1).executor": "Run",
-    "Application.A733_Wetterstation.executor": "Run",
-    "Application.ArrayUebung.executor": "Run",
-    "Application.Arraystesten.executor": "Run",
-    "Application.AutoTest2.executor": "Run",
     "Application.Fahrkartenautomat.executor": "Run",
-    "Application.KiezmedienTest.executor": "Run",
-    "Application.KontoTest.executor": "Run",
-    "Application.Kugel.executor": "Run",
-    "Application.Lotto.executor": "Run",
-    "Application.MethodeUebung.executor": "Run",
-    "Application.Methoden.executor": "Run",
-    "Application.NeueArrayUebung.executor": "Run",
-    "Application.Palindrom.executor": "Run",
-    "Application.RaumschiffTest.executor": "Run",
-    "Application.SchuelerTest.executor": "Run",
-    "Application.UngeradeZahlen.executor": "Run",
-    "Application.Zahlen.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/Ausbildung 24-27/IdeaProjects/Project_25.11.24/src/Auswahlstrukturen_1.java",
-    "project.structure.last.edited": "SDKs",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "preferences.keymap"
+    "last_opened_file_path": "D:/Ausbildung 24-27/IdeaProjects/Fahrkartenautomat",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.NeueArrayUebung">
-    <configuration name="AutoTest2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="AutoTest2" />
-      <module name="Fahrkartenautomat" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="KiezmedienTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Kiezmedien.KiezmedienTest" />
-      <module name="Fahrkartenautomat" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Kiezmedien.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="KontoTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="KontoTest" />
-      <module name="Fahrkartenautomat" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="NeueArrayUebung" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="NeueArrayUebung" />
-      <module name="Fahrkartenautomat" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="RaumschiffTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Raumschiff.RaumschiffTest" />
+  <component name="RunManager">
+    <configuration name="Fahrkartenautomat" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Fahrkartenautomat" />
       <module name="Fahrkartenautomat" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -140,11 +57,7 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.NeueArrayUebung" />
-        <item itemvalue="Application.KiezmedienTest" />
-        <item itemvalue="Application.RaumschiffTest" />
-        <item itemvalue="Application.AutoTest2" />
-        <item itemvalue="Application.KontoTest" />
+        <item itemvalue="Application.Fahrkartenautomat" />
       </list>
     </recent_temporary>
   </component>
@@ -157,55 +70,17 @@
       <option name="presentableId" value="Default" />
       <updated>1730721050294</updated>
     </task>
-    <task id="LOCAL-00001" summary="übengen + started with the fahrartenautomat proj">
-      <option name="closed" value="true" />
-      <created>1730721974915</created>
-      <option name="number" value="00001" />
-      <option name="presentableId" value="LOCAL-00001" />
-      <option name="project" value="LOCAL" />
-      <updated>1730721974915</updated>
-    </task>
-    <task id="LOCAL-00002" summary="Ausgabe des Fahrkartenautomaten anpassen.  Anzahl der Tickets hinzufügen.">
-      <option name="closed" value="true" />
-      <created>1732527101004</created>
-      <option name="number" value="00002" />
-      <option name="presentableId" value="LOCAL-00002" />
-      <option name="project" value="LOCAL" />
-      <updated>1732527101004</updated>
-    </task>
-    <task id="LOCAL-00003" summary="Übungen für Auswajlstrukuren">
-      <option name="closed" value="true" />
-      <created>1732793152778</created>
-      <option name="number" value="00003" />
-      <option name="presentableId" value="LOCAL-00003" />
-      <option name="project" value="LOCAL" />
-      <updated>1732793152778</updated>
-    </task>
-    <task id="LOCAL-00004" summary="fixed error">
-      <option name="closed" value="true" />
-      <created>1732798282992</created>
-      <option name="number" value="00004" />
-      <option name="presentableId" value="LOCAL-00004" />
-      <option name="project" value="LOCAL" />
-      <updated>1732798282992</updated>
-    </task>
-    <task id="LOCAL-00005" summary="java exercises">
-      <option name="closed" value="true" />
-      <created>1759936704235</created>
-      <option name="number" value="00005" />
-      <option name="presentableId" value="LOCAL-00005" />
-      <option name="project" value="LOCAL" />
-      <updated>1759936704235</updated>
-    </task>
-    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
-  <component name="VcsManagerConfiguration">
-    <MESSAGE value="übengen + started with the fahrartenautomat proj" />
-    <MESSAGE value="Ausgabe des Fahrkartenautomaten anpassen.  Anzahl der Tickets hinzufügen." />
-    <MESSAGE value="Übungen für Auswajlstrukuren" />
-    <MESSAGE value="fixed error" />
-    <MESSAGE value="java exercises" />
-    <option name="LAST_COMMIT_MESSAGE" value="java exercises" />
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>
