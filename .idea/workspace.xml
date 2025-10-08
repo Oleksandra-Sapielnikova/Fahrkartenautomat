@@ -1,14 +1,133 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AnalysisUIOptions">
+    <option name="SCOPE_TYPE" value="8" />
+    <option name="CUSTOM_SCOPE_NAME" value="Raumschiff" />
+  </component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b84e64ce-c294-4858-b8b1-a2194531a68e" name="Changes" comment="Ausgabe des Fahrkartenautomaten anpassen.  Anzahl der Tickets hinzufügen.">
-      <change afterPath="$PROJECT_DIR$/src/A421_Rabattsystem.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/A422_GroessterWert.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/A423_BMI.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/A424_Schaltjahr.java" afterDir="false" />
+    <list default="true" id="b84e64ce-c294-4858-b8b1-a2194531a68e" name="Changes" comment="fixed error">
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/Raumschiff/Ladung.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/Raumschiff/Raumschiff.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/Raumschiff/RaumschiffTest.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/Raumschiff/class-use/Ladung.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/Raumschiff/class-use/Raumschiff.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/Raumschiff/class-use/RaumschiffTest.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/Raumschiff/package-summary.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/Raumschiff/package-tree.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/Raumschiff/package-use.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/allclasses-index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/allpackages-index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/element-list" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/help-doc.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/index-files/index-1.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/index-files/index-10.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/index-files/index-2.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/index-files/index-3.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/index-files/index-4.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/index-files/index-5.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/index-files/index-6.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/index-files/index-7.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/index-files/index-8.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/index-files/index-9.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/legal/ADDITIONAL_LICENSE_INFO" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/legal/ASSEMBLY_EXCEPTION" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/legal/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/legal/dejavufonts.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/legal/jquery.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/legal/jqueryUI.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/member-search-index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/module-search-index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/overview-tree.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/package-search-index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/copy.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSans-Bold.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSans-Bold.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSans-BoldOblique.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSans-BoldOblique.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSans-Oblique.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSans-Oblique.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSans.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSans.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSansMono-Bold.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSansMono-Bold.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSansMono-BoldOblique.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSansMono-BoldOblique.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSansMono-Oblique.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSansMono-Oblique.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSansMono.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSansMono.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSerif-Bold.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSerif-Bold.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSerif-BoldItalic.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSerif-BoldItalic.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSerif-Italic.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSerif-Italic.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSerif.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/DejaVuLGCSerif.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/fonts/dejavu.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/glass.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/jquery-ui.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/link.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/stylesheet.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/resource-files/x.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/script-files/jquery-3.7.1.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/script-files/jquery-ui.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/script-files/script.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/script-files/search-page.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/script-files/search.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/search.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/tag-search-index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/doc/type-search-index.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kiezmedien.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/A51_Schleifen.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/A521_Addieren.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/A522_EinMalEins.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/A523_Zinseszins.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/A524_Matrix.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/A525_Treppe.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/A5_1_2_Algorithmen_planen.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/A621_Volumen.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/A623_PCHaendler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/A624_Urlaub.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/A722_ArrayUebung.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/A731_Suche.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/A733_Wetterstation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ArrayUebung.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Arraystesten.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Auto2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AutoTest2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Besitzer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Halter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Kiezmedien/Brettspiel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Kiezmedien/CD.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Kiezmedien/DVD.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Kiezmedien/KiezmedienTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Kiezmedien/Medium.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Kiezmedien/Spiel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Kiezmedien/Videospiel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Klassenlehrer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Konto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/KontoTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Kugel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Lotto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/MethodeUebung.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Methoden.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/NeueArrayUebung.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Palindrom.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Raumschiff/Ladung.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Raumschiff/Raumschiff.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Raumschiff/RaumschiffTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Schueler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/SchuelerTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/UngeradeZahlen.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Zahlen.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Fahrkartenautomat.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Fahrkartenautomat.java" afterDir="false" />
     </list>
@@ -27,11 +146,13 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="NamedScopeManager">
+    <scope name="Raumschiff" pattern="src:Raumschiff.*" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
 }</component>
   <component name="ProjectId" id="2oNroQJcJxCYJP106dhei7dDXfp" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -41,36 +162,84 @@
     "Application.A421_Rabattsystem.executor": "Run",
     "Application.A422_GroessterWert.executor": "Run",
     "Application.A423_BMI.executor": "Run",
+    "Application.A51_Schleifen.executor": "Run",
+    "Application.A521_Addieren.executor": "Run",
+    "Application.A522_EinMalEins.executor": "Run",
+    "Application.A523_Zinseszins.executor": "Run",
+    "Application.A524_Matrix.executor": "Run",
+    "Application.A5_1_2_Algorithmen_planen.executor": "Run",
+    "Application.A621_Volumen.executor": "Run",
+    "Application.A623_PCHaendler.executor": "Run",
+    "Application.A624_Urlaub.executor": "Run",
+    "Application.A722_ArrayUebung.executor": "Run",
+    "Application.A731_Suche.executor": "Run",
+    "Application.A733_Wetterstation (1).executor": "Run",
+    "Application.A733_Wetterstation.executor": "Run",
+    "Application.ArrayUebung.executor": "Run",
+    "Application.Arraystesten.executor": "Run",
+    "Application.AutoTest2.executor": "Run",
     "Application.Fahrkartenautomat.executor": "Run",
+    "Application.KiezmedienTest.executor": "Run",
+    "Application.KontoTest.executor": "Run",
+    "Application.Kugel.executor": "Run",
+    "Application.Lotto.executor": "Run",
+    "Application.MethodeUebung.executor": "Run",
+    "Application.Methoden.executor": "Run",
+    "Application.NeueArrayUebung.executor": "Run",
+    "Application.Palindrom.executor": "Run",
+    "Application.RaumschiffTest.executor": "Run",
+    "Application.SchuelerTest.executor": "Run",
+    "Application.UngeradeZahlen.executor": "Run",
+    "Application.Zahlen.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "master",
-    "kotlin-language-version-configured": "true"
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Ausbildung 24-27/IdeaProjects/Project_25.11.24/src/Auswahlstrukturen_1.java",
+    "project.structure.last.edited": "SDKs",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "preferences.keymap"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.Fahrkartenautomat">
-    <configuration name="A421_Rabattsystem" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="A421_Rabattsystem" />
+  <component name="RunManager" selected="Application.NeueArrayUebung">
+    <configuration name="AutoTest2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="AutoTest2" />
       <module name="Fahrkartenautomat" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="A422_GroessterWert" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="A422_GroessterWert" />
+    <configuration name="KiezmedienTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Kiezmedien.KiezmedienTest" />
+      <module name="Fahrkartenautomat" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Kiezmedien.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="KontoTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="KontoTest" />
       <module name="Fahrkartenautomat" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="A423_BMI" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="A423_BMI" />
+    <configuration name="NeueArrayUebung" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="NeueArrayUebung" />
       <module name="Fahrkartenautomat" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Fahrkartenautomat" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Fahrkartenautomat" />
+    <configuration name="RaumschiffTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Raumschiff.RaumschiffTest" />
       <module name="Fahrkartenautomat" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -78,10 +247,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.Fahrkartenautomat" />
-        <item itemvalue="Application.A423_BMI" />
-        <item itemvalue="Application.A422_GroessterWert" />
-        <item itemvalue="Application.A421_Rabattsystem" />
+        <item itemvalue="Application.NeueArrayUebung" />
+        <item itemvalue="Application.KiezmedienTest" />
+        <item itemvalue="Application.RaumschiffTest" />
+        <item itemvalue="Application.AutoTest2" />
+        <item itemvalue="Application.KontoTest" />
       </list>
     </recent_temporary>
   </component>
@@ -110,12 +280,30 @@
       <option name="project" value="LOCAL" />
       <updated>1732527101004</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Übungen für Auswajlstrukuren">
+      <option name="closed" value="true" />
+      <created>1732793152778</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1732793152778</updated>
+    </task>
+    <task id="LOCAL-00004" summary="fixed error">
+      <option name="closed" value="true" />
+      <created>1732798282992</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1732798282992</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="übengen + started with the fahrartenautomat proj" />
     <MESSAGE value="Ausgabe des Fahrkartenautomaten anpassen.  Anzahl der Tickets hinzufügen." />
-    <option name="LAST_COMMIT_MESSAGE" value="Ausgabe des Fahrkartenautomaten anpassen.  Anzahl der Tickets hinzufügen." />
+    <MESSAGE value="Übungen für Auswajlstrukuren" />
+    <MESSAGE value="fixed error" />
+    <option name="LAST_COMMIT_MESSAGE" value="fixed error" />
   </component>
 </project>
